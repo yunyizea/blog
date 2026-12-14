@@ -3,5 +3,10 @@
     "name": "Coding",
     "slug": "coding",
     "description": "编程日常"
+  },
+  {
+    "name": "Deployment",
+    "slug": "deployment",
+    "description": "部署运维"
   }
 ]

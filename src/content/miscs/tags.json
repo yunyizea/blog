@@ -5,5 +5,7 @@
   { "name": "TypeScript", "slug": "typescript" },
   { "name": "CSS", "slug": "css" },
   { "name": "Markdown", "slug": "markdown" },
-  { "name": "Tutorial", "slug": "tutorial" }
+  { "name": "Tutorial", "slug": "tutorial" },
+  { "name": "Kubernetes", "slug": "kubernetes" },
+  { "name": "Cluster", "slug": "cluster" }
 ]
